@@ -3,8 +3,7 @@
 This project presents an interactive Budget vs Actual Analysis Dashboard built in Microsoft Excel.
 
 The dashboard enables management teams to:
-
-Monitor financial performance
+- Monitor financial performance
 Compare planned budgets against actual spending
 Identify cost variances
 Analyze department-wise financial efficiency
